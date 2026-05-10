@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-Flowgate.NotificationWorker-2de680cf-ba90-4130-98f4-965c9d78f8f3</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Flowgate.Application\Flowgate.Application.csproj" />
+    <ProjectReference Include="..\Flowgate.Infrastructure\Flowgate.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

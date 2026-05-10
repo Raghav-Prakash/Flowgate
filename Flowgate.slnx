@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Flowgate.API/Flowgate.API.csproj" />
+  <Project Path="Flowgate.Application/Flowgate.Application.csproj" />
+  <Project Path="Flowgate.Domain/Flowgate.Domain.csproj" />
+  <Project Path="Flowgate.Infrastructure/Flowgate.Infrastructure.csproj" />
+  <Project Path="Flowgate.NotificationWorker/Flowgate.NotificationWorker.csproj" />
+  <Project Path="Flowgate.Tests/Flowgate.Tests.csproj" />
+</Solution>
